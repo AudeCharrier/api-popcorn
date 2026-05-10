@@ -50,7 +50,7 @@ const cinemaData = [
 
 app.use(
 	cors({
-		origin: process.env.CLIENT_URL, // Ici, il va lire ton "*"
+		origin: process.env.CLIENT_URL,
 	}),
 );
 app.get("/", (req, res) => {
