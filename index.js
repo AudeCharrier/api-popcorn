@@ -47,7 +47,12 @@ const cinemaData = [
 		lienSite: "https://www.ville-montreuil-sur-mer.fr/cinema/",
 	},
 ];
-app.use(cors("*"));
+
+app.use(
+	cors({
+		origin: process.env.CLIENT_URL, // Ici, il va lire ton "*"
+	}),
+);
 app.get("/", (req, res) => {
 	res.json({ cinemaData });
 });
